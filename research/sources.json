@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 9,
+    "cid": "9426668217047894639",
+    "name": "和食堂 穰(ゆたか)｜定食ランチ・天ぷら おでんディナー 八王子 居酒屋",
+    "address": "〒192-0046 東京都八王子市明神町４丁目２−２ 秀和第2八王子レジデンス 107",
+    "phone": "042-649-8626",
+    "hours": "昼11:15〜15:00／夜17:00〜22:00",
+    "closed": "日曜日",
+    "hoursConflict": "Google/食べログ昼15時終了、公式/IG14:30終了。Google優先で15時、L.O.未掲載。"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=9426668217047894639",
+    "https://washokudouyutaka-hachiouji.foodre.jp/",
+    "https://tabelog.com/tokyo/A1329/A132904/13133657/",
+    "https://retty.me/reserve/100000843673/",
+    "https://hachioji.yomsubi.com/ct_shop/2635/",
+    "https://www.instagram.com/washokudouyutaka.223/"
+  ],
+  "photoSource": {
+    "folder": "1SwINXn_Tp9XRBK-wQvFSLrT2ScuucInZ",
+    "hero": {
+      "driveId": "1yhNuAQvEYRe5hs8GDyjUmfXD-hsBfmu_",
+      "title": "IMG_6156.JPG",
+      "width": 1477,
+      "height": 1108
+    },
+    "detail": {
+      "driveId": "1UrkJPQ7hz3mgVF2wmdLvXB05gvOuyxn_",
+      "title": "IMG_6148.JPG",
+      "width": 1477,
+      "height": 1108
+    }
+  },
+  "omissions": [
+    "昼の終了時刻は公式14:30とGoogle15:00が異なるため、親が確認したGoogle15:00を優先。",
+    "料理・ドリンクの詳細ラストオーダーは媒体差があるため省略。",
+    "投稿3200円など宴会コースの現在価格は確定できないため掲載しない。",
+    "祝日の月曜日の休業はGoogleと同一条件で確定できないため固定休に加えない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
